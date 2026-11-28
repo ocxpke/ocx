@@ -4634,7 +4634,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8785639247575089152-C49678.pdf?response-content-disposition=attachment%3B%20filename%3DC49678.pdf%3B%20filename%2A%3DUTF-8%27%27C49678.pdf&x-oss-date=20261109T210046Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=7e6a13b181041893866809dbb237de92ca389e012bbeb5c46174e68e74b380a3"
 			(at 196.85 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4701,6 +4701,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 196.85 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 196.85 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4925,7 +4936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706704589537280-C27834.pdf?response-content-disposition=attachment%3B%20filename%3DC27834.pdf%3B%20filename%2A%3DUTF-8%27%27C27834.pdf&x-oss-date=20261110T160600Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=228b025ad43d187884af5af531ea34e8282c1e14136d5884c6b68829f2770fb2"
 			(at 76.2 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4992,6 +5003,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 76.2 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 76.2 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -5137,7 +5159,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579709121605926912-C78395.pdf?response-content-disposition=attachment%3B%20filename%3DC78395.pdf%3B%20filename%2A%3DUTF-8%27%27C78395.pdf&x-oss-date=20261110T155211Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4f0987c00d43b7d897e2af26cbcdaf2d9bdf764a38b861e100b9c4d7733af964"
 			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5182,6 +5204,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 53.34 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5307,6 +5340,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 62.23 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8f70e4ed-a9ce-4187-9bf2-e31401bef516")
 		)
@@ -5362,7 +5406,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8639582106218377216-C2297.pdf?response-content-disposition=attachment%3B%20filename%3DC2297.pdf%3B%20filename%2A%3DUTF-8%27%27C2297.pdf&x-oss-date=20261110T155302Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0148a8cdc0e0292e4ad10fb7e6b75adbceba9139ac70bcbb5e205505145fc80e"
 			(at 256.54 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5450,6 +5494,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 256.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2173abfe-48e1-4196-8730-2bb2b3bfe1af")
 		)
@@ -5508,7 +5563,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706537310543872-C17561.pdf?response-content-disposition=attachment%3B%20filename%3DC17561.pdf%3B%20filename%2A%3DUTF-8%27%27C17561.pdf&x-oss-date=20261110T160620Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=7645dbcc6c527a2931fc1fdf55d0fdf0022e5fbabfe5fbc7de3de01791ac6576"
 			(at 113.03 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5585,6 +5640,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 113.03 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f08f2810-877c-4a83-8513-de4a2f3443e3")
 		)
@@ -5643,7 +5709,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8562006687172894720-C17408.pdf?response-content-disposition=attachment%3B%20filename%3DC17408.pdf%3B%20filename%2A%3DUTF-8%27%27C17408.pdf&x-oss-date=20261110T160457Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=786e90164d96f6f2afefc6cbd92d74391be6b658f2f0f350ef90be010de12580"
 			(at 267.97 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5710,6 +5776,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 267.97 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 267.97 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -5845,6 +5922,17 @@
 			)
 		)
 		(property "FT Origin" "Anchor"
+			(at 46.99 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 46.99 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6171,6 +6259,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 76.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d279145-9706-495c-8b50-6f3a013381d9")
 		)
@@ -6228,7 +6327,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8785639247575089152-C49678.pdf?response-content-disposition=attachment%3B%20filename%3DC49678.pdf%3B%20filename%2A%3DUTF-8%27%27C49678.pdf&x-oss-date=20261109T210046Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=7e6a13b181041893866809dbb237de92ca389e012bbeb5c46174e68e74b380a3"
 			(at 80.01 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6295,6 +6394,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 80.01 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 80.01 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6440,7 +6550,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8785903181213302784-C46550460.pdf?response-content-disposition=attachment%3B%20filename%3DC46550460.pdf%3B%20filename%2A%3DUTF-8%27%27C46550460.pdf&x-oss-date=20261109T210832Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=648e3a961e5713e445e122731ca6aa01bf2e460535e3e1f2f53dcfe9f59497ae"
 			(at 67.31 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6474,6 +6584,17 @@
 			)
 		)
 		(property "MPN" "MA16V100M6X6"
+			(at 67.31 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
 			(at 67.31 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -6542,7 +6663,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706537310543872-C17561.pdf?response-content-disposition=attachment%3B%20filename%3DC17561.pdf%3B%20filename%2A%3DUTF-8%27%27C17561.pdf&x-oss-date=20261110T160620Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=7645dbcc6c527a2931fc1fdf55d0fdf0022e5fbabfe5fbc7de3de01791ac6576"
 			(at 113.03 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6609,6 +6730,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 113.03 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 113.03 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -6756,6 +6888,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 93.98 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "3b8635b2-1f75-4e9d-8489-588f2b31a567")
 		)
@@ -6828,7 +6971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706534529449984-C17560.pdf?response-content-disposition=attachment%3B%20filename%3DC17560.pdf%3B%20filename%2A%3DUTF-8%27%27C17560.pdf&x-oss-date=20261110T160702Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b180d1081f208ec5db80c594748418a4db70c6892fe8e9ea88aed8590e59bd48"
 			(at 217.17 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6905,6 +7048,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 217.17 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "76777048-2673-4d1b-bc11-57cafc9cb987")
 		)
@@ -6963,7 +7117,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579705901886210048-C25334.pdf?response-content-disposition=attachment%3B%20filename%3DC25334.pdf%3B%20filename%2A%3DUTF-8%27%27C25334.pdf&x-oss-date=20261110T160817Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=3e9de8e7acedb5ba10e01d7ce6050fff9511e69ab24f48dc144d686e2182b7e3"
 			(at 54.61 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6997,6 +7151,17 @@
 			)
 		)
 		(property "MPN" "1206W4F100LT5E"
+			(at 54.61 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 54.61 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7145,7 +7310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588884762689196032-C149504.pdf?response-content-disposition=attachment%3B%20filename%3DC149504.pdf%3B%20filename%2A%3DUTF-8%27%27C149504.pdf&x-oss-date=20261110T160640Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=80fbdee6f5066df1cf8aa730bf9018886719d26ae8a1e96dca4b59d9af9907ac"
 			(at 217.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7212,6 +7377,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 217.17 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 217.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7436,7 +7612,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8785639247575089152-C49678.pdf?response-content-disposition=attachment%3B%20filename%3DC49678.pdf%3B%20filename%2A%3DUTF-8%27%27C49678.pdf&x-oss-date=20261109T210046Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=7e6a13b181041893866809dbb237de92ca389e012bbeb5c46174e68e74b380a3"
 			(at 160.02 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7503,6 +7679,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 160.02 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 160.02 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7649,7 +7836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706704589537280-C27834.pdf?response-content-disposition=attachment%3B%20filename%3DC27834.pdf%3B%20filename%2A%3DUTF-8%27%27C27834.pdf&x-oss-date=20261110T160600Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5ntKoLQubpX76iBe2DUlXoDTuIVm6%2F4kzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZY3h1c1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpmQ9dGrJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIYoRzp6KWD5sagAEEl1RJs8F%2BFE6Z2CcsDx8pUCRQk2vrTtwKZYDTFIq1JygYczByE2ZLfy0UBjKxIm8r83CXRfw5Q0FgIO%2BM1Mj%2FxCpO12NjLbCMo9C8lcuUj8y4dZm7uASUmKp4GMSmuBzYvFRyQbjBJlvl946lwgNBAZZkt%2BbrQMo9cgbcuJrZACAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZXa8dTevXjjyFeqzVBm9tjSq%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=228b025ad43d187884af5af531ea34e8282c1e14136d5884c6b68829f2770fb2"
 			(at 76.2 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7716,6 +7903,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 76.2 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 76.2 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -7863,7 +8061,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706866424995840-C45783.pdf?response-content-disposition=attachment%3B%20filename%3DC45783.pdf%3B%20filename%2A%3DUTF-8%27%27C45783.pdf&x-oss-date=20261109T210111Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=20751ba7d6bc5a7d9f8cd17b278da82c6427484b1e17399cdc111c487f1a228a"
 			(at 232.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7930,6 +8128,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 232.41 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 232.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8387,7 +8596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/getmedia/6adcb47d-8b55-416c-976e-1e22e0d2848c/xal4000.pdf"
 			(at 210.82 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8454,6 +8663,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 210.82 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 210.82 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -8601,7 +8821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706866424995840-C45783.pdf?response-content-disposition=attachment%3B%20filename%3DC45783.pdf%3B%20filename%2A%3DUTF-8%27%27C45783.pdf&x-oss-date=20261109T210111Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=20751ba7d6bc5a7d9f8cd17b278da82c6427484b1e17399cdc111c487f1a228a"
 			(at 246.38 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8668,6 +8888,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 246.38 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 246.38 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8971,6 +9202,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" ""
+			(at 181.61 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "acc895fe-a729-4b3d-a2a8-3f7535f077de")
 		)
@@ -9088,6 +9330,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 224.79 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 224.79 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9233,7 +9486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706853607202816-C15850.pdf?response-content-disposition=attachment%3B%20filename%3DC15850.pdf%3B%20filename%2A%3DUTF-8%27%27C15850.pdf&x-oss-date=20261109T210013Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=274fb137b8bbe0e2afc812682dee24a27fe8014d100a473e14bca8d31efb4d64"
 			(at 146.05 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9300,6 +9553,17 @@
 			)
 		)
 		(property "FT Origin" ""
+			(at 146.05 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" ""
 			(at 146.05 93.98 0)
 			(hide yes)
 			(show_name no)
