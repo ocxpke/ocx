@@ -90,7 +90,7 @@
           ""
         ],
         [
-          "unconnected_items|207030000|111912500|F.Cu|4|03b23961-2cb6-41c9-ac5b-06b7aa5d034c|2665f4d8-e06c-4af1-b72f-e83c2c32667b",
+          "unconnected_items|207030000|111912500|F.Cu|4|03b23961-2cb6-41c9-ac5b-06b7aa5d034c|e3b12215-dac6-4b36-8104-6c35e7e23c58",
           ""
         ],
         [
@@ -183,7 +183,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.6,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -738,8 +738,20 @@
         },
         {
           "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
           "label": "FT Origin",
           "name": "FT Origin",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "FT Rotation Offset",
+          "name": "FT Rotation Offset",
           "show": true
         },
         {
@@ -776,12 +788,6 @@
           "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Datasheet",
-          "name": "Datasheet",
           "show": true
         },
         {
