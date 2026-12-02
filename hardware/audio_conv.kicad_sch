@@ -2436,7 +2436,7 @@
 				)
 			)
 		)
-		(property "Value" "100 Ohms @ 100 MHz 0.8A"
+		(property "Value" "100 Ohms @ 100 MHz 1A"
 			(at 185.3819 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2457,7 +2457,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756360797033779200-C1015.pdf?response-content-disposition=attachment%3B%20filename%3DC1015.pdf%3B%20filename%2A%3DUTF-8%27%27C1015.pdf&x-oss-date=20261110T155400Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c720a9870aeee22489d04221cd466c8b57327eb6c49f81825d264a6d92352b31"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/815-ACML-0805-101T"
 			(at 185.42 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2512,7 +2512,7 @@
 				)
 			)
 		)
-		(property "MPN" "GZ2012D101TF"
+		(property "MPN" "ACML-0805-101-T"
 			(at 185.42 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2535,6 +2535,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 185.42 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "815-ACML-0805-101T"
+			(at 185.42 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 185.42 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2583,7 +2605,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220pF C0G"
+		(property "Value" "220pF X7R"
 			(at 204.47 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2605,7 +2627,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588898764141056001-C107145.pdf?response-content-disposition=attachment%3B%20filename%3DC107145.pdf%3B%20filename%2A%3DUTF-8%27%27C107145.pdf&x-oss-date=20261109T210514Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=70a9f98f866d35ba71fb22633442022e651d8929bb76e650bcd99e550b3faa02"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/603-CC805KRX7R9BB221"
 			(at 201.93 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2693,6 +2715,28 @@
 				)
 			)
 		)
+		(property "MOUSER" "603-CC805KRX7R9BB221"
+			(at 201.93 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
+			(at 201.93 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f166efee-421e-43af-9643-310ac52fcf5c")
 		)
@@ -2751,7 +2795,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706836171481088-C5378.pdf?response-content-disposition=attachment%3B%20filename%3DC5378.pdf%3B%20filename%2A%3DUTF-8%27%27C5378.pdf&x-oss-date=20261109T210444Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=ceb0bc31928f76d3389b4ab5777eb16bdbb62ae0878acc80dee1958e6af6276b"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/187-CL21B224KBFNNNG"
 			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2806,7 +2850,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B224KBFNNNE"
+		(property "MPN" "CL21B224KBFNNNG"
 			(at 114.3 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -2829,6 +2873,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 114.3 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "187-CL21B224KBFNNNG"
+			(at 114.3 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 114.3 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -2897,7 +2963,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706691947905024-C26010.pdf?response-content-disposition=attachment%3B%20filename%3DC26010.pdf%3B%20filename%2A%3DUTF-8%27%27C26010.pdf&x-oss-date=20261110T160253Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=3041df673cf5fb17428903f204a72f51592d1577cd65fe0c141869859e8164a3"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/603-RC0805FR-073K3L"
 			(at 77.47 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2952,7 +3018,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F3301T5E"
+		(property "MPN" "RC0805FR-073K3L"
 			(at 77.47 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -2975,6 +3041,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 77.47 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "603-RC0805FR-073K3L"
+			(at 77.47 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 77.47 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -3198,7 +3286,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706862000279552-C28323.pdf?response-content-disposition=attachment%3B%20filename%3DC28323.pdf%3B%20filename%2A%3DUTF-8%27%27C28323.pdf&x-oss-date=20261109T210219Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2eb2774e3d10358cfb7727a528f3cdfb27e36b4ad160877363a08c325e6ef165"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/187-CL21B105KBFNNNF"
 			(at 143.51 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3253,7 +3341,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B105KBFNNNE"
+		(property "MPN" "CL21B105KBFNNNF"
 			(at 143.51 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -3276,6 +3364,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 143.51 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "187-CL21B105KBFNNNF"
+			(at 143.51 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 143.51 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -3346,7 +3456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706950155616256-C46653.pdf?response-content-disposition=attachment%3B%20filename%3DC46653.pdf%3B%20filename%2A%3DUTF-8%27%27C46653.pdf&x-oss-date=20261109T210725Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8efd1baf290392097819823eba28fb02a1389cc9cad181aab521fb41d150dc81"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/187-CL21B102KBCNNNC"
 			(at 96.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3424,6 +3534,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 96.52 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "187-CL21B102KBCNNNC"
+			(at 96.52 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 96.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3570,7 +3702,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706499678978048-C17513.pdf?response-content-disposition=attachment%3B%20filename%3DC17513.pdf%3B%20filename%2A%3DUTF-8%27%27C17513.pdf&x-oss-date=20261110T160232Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c2e1458f7c7fa6217c3ceaa67e1b80690bc202b898634719bd0601a6033dc6bc"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/603-RC0805FR-071KL"
 			(at 90.17 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3625,7 +3757,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1001T5E"
+		(property "MPN" "RC0805FR-071KL"
 			(at 90.17 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -3648,6 +3780,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 90.17 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "603-RC0805FR-071KL"
+			(at 90.17 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 90.17 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -3717,7 +3871,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706836171481088-C5378.pdf?response-content-disposition=attachment%3B%20filename%3DC5378.pdf%3B%20filename%2A%3DUTF-8%27%27C5378.pdf&x-oss-date=20261109T210444Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=ceb0bc31928f76d3389b4ab5777eb16bdbb62ae0878acc80dee1958e6af6276b"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/187-CL21B224KBFNNNG"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3772,7 +3926,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B224KBFNNNE"
+		(property "MPN" "CL21B224KBFNNNG"
 			(at 134.62 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -3795,6 +3949,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 134.62 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "187-CL21B224KBFNNNG"
+			(at 134.62 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 134.62 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -3843,7 +4019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220pF C0G"
+		(property "Value" "220pF X7R"
 			(at 204.47 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3865,7 +4041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588898764141056001-C107145.pdf?response-content-disposition=attachment%3B%20filename%3DC107145.pdf%3B%20filename%2A%3DUTF-8%27%27C107145.pdf&x-oss-date=20261109T210514Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=70a9f98f866d35ba71fb22633442022e651d8929bb76e650bcd99e550b3faa02"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/603-CC805KRX7R9BB221"
 			(at 201.93 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3953,6 +4129,28 @@
 				)
 			)
 		)
+		(property "MOUSER" "603-CC805KRX7R9BB221"
+			(at 201.93 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
+			(at 201.93 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44089e34-cab2-4ef3-aed5-30c1fd7b1dab")
 		)
@@ -3990,7 +4188,7 @@
 				)
 			)
 		)
-		(property "Value" "100 Ohms @ 100 MHz 0.8A"
+		(property "Value" "100 Ohms @ 100 MHz 1A"
 			(at 185.3819 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4011,7 +4209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756360797033779200-C1015.pdf?response-content-disposition=attachment%3B%20filename%3DC1015.pdf%3B%20filename%2A%3DUTF-8%27%27C1015.pdf&x-oss-date=20261110T155400Z&x-oss-expires=3600&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c720a9870aeee22489d04221cd466c8b57327eb6c49f81825d264a6d92352b31"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/815-ACML-0805-101T"
 			(at 185.42 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4066,7 +4264,7 @@
 				)
 			)
 		)
-		(property "MPN" "GZ2012D101TF"
+		(property "MPN" "ACML-0805-101-T"
 			(at 185.42 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -4089,6 +4287,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 185.42 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "815-ACML-0805-101T"
+			(at 185.42 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 185.42 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -4313,7 +4533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706600753725440-C17713.pdf?response-content-disposition=attachment%3B%20filename%3DC17713.pdf%3B%20filename%2A%3DUTF-8%27%27C17713.pdf&x-oss-date=20261110T160524Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6a692b94bd8d4d42c08d2d3d94ffafe7546a5fa5c7217b17db2949935ce54b0a"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/603-RC0805FR-0747KL"
 			(at 133.35 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4368,7 +4588,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F4702T5E"
+		(property "MPN" "RC0805FR-0747KL"
 			(at 133.35 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4391,6 +4611,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 133.35 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "603-RC0805FR-0747KL"
+			(at 133.35 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 133.35 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4461,7 +4703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588889744607989760-C131337.pdf?response-content-disposition=attachment%3B%20filename%3DC131337.pdf%3B%20filename%2A%3DUTF-8%27%27C131337.pdf&x-oss-date=20261110T160056Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5nDc9XDproU87TeSEz7r0Itde1WpYL8gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfMLyFE1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrMdo7hGzvyAFpORa%2Bb5wchMHn6pr9EWOXuJZUIn3b%2FstWNupKq5ldctHSeoXq108CXVnU5PXYIpaXiKaKWD5sagAECa533DkICYqH9HIOr8TLfJrRLSFkHqHFeX1pAD%2Frb9%2FdAQ80CMc1Gt3CWD%2Bn399wkgX73dZQP8WOm%2FIrVCeYUkUIfkKuEFOZUFxrSSx0JfyJhvLnFTu3%2BFcBj1j4NkMUwLdlx51lCaJIdcftAyMdLVzsEOBo51jkvsRrCe2d7xCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZv8owKe5Dv5JjJKBxybzJGWa%2F20261110%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=60cb150dc176736e30ecd3ba154b2dca615227846890ef156a6aab8e092ada0f"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/813/ePH-2487508.pdf"
 			(at 214.63 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4549,6 +4791,28 @@
 				)
 			)
 		)
+		(property "MOUSER" "306-B2BPHKSLFSNPP"
+			(at 214.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
+			(at 214.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d1584ca9-9e08-43f1-9df0-f71a71627064")
 		)
@@ -4573,7 +4837,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d52f4645-da81-4c72-987f-9ef677d6f392")
 		(property "Reference" "U4"
@@ -4686,6 +4950,28 @@
 				)
 			)
 		)
+		(property "MOUSER" "621-PAM8302AADCR"
+			(at 156.21 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" "PAM8302AADCRDICT-ND"
+			(at 156.21 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "e2349086-37f9-40c1-a9fb-1a123340a4d8")
 		)
@@ -4765,7 +5051,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8770988577683853312-C1744.pdf?response-content-disposition=attachment%3B%20filename%3DC1744.pdf%3B%20filename%2A%3DUTF-8%27%27C1744.pdf&x-oss-date=20261109T210149Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=df3fc513fa711b2859d976e1bf0193bbe256c032662d090cd7641ca0abb2241f"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/77-VJ0805Y472KXACBC"
 			(at 82.55 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4820,7 +5106,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B472K500NT"
+		(property "MPN" "VJ0805Y472KXACW1BC"
 			(at 82.55 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4843,6 +5129,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 82.55 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "77-VJ0805Y472KXACBC"
+			(at 82.55 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 82.55 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4989,7 +5297,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706853607202816-C15850.pdf?response-content-disposition=attachment%3B%20filename%3DC15850.pdf%3B%20filename%2A%3DUTF-8%27%27C15850.pdf&x-oss-date=20261109T210013Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qCPPnDpr53xqCAdUPGiWY8Z%2B0VqL3eoTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbVajnY1557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkpqVNEErJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI%2BG%2BiPKKWD5sagAFn%2B6Ani6GURhTPSa6%2FEyi6IQxa%2B%2BNi0IxS8XZ5k332S6OFz4ykpArwCsf%2Bgkdh%2Fbty8nUz2erTLzJQ1ElmbTDeA6d0vDGV6dxhetyzBAVTDdPhRQJ1fVrnxUmBpKsx6LLoGDXmX4MktdwA%2Fcyo6Jcq7DkJ0k%2FCZh2xxOUHrHU6%2BCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY7wCwKaVqbkwewmfikb9GxuC%2F20261109%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=274fb137b8bbe0e2afc812682dee24a27fe8014d100a473e14bca8d31efb4d64"
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/187-CL21A106KAYNNNG"
 			(at 143.51 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5044,7 +5352,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL21A106KAYNNNG"
 			(at 143.51 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -5067,6 +5375,28 @@
 			)
 		)
 		(property "FT Rotation Offset" ""
+			(at 143.51 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "187-CL21A106KAYNNNG"
+			(at 143.51 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
 			(at 143.51 63.5 90)
 			(hide yes)
 			(show_name no)
